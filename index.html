@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas, My Love!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #0f4c75, #3282b8, #bbe1fa);
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: #fff;
+            font-size: 1em;
+            animation: fall 10s linear infinite;
+        }
+        @keyframes fall {
+            to { transform: translateY(100vh); }
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        .love-words {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #ff6b6b;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .tree {
+            font-size: 4em;
+            margin: 20px 0;
+        }
+        button {
+            background: #ff6b6b;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background: #ff5252;
+        }
+        #message {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.2em;
+            color: #ffeaa7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Merry Christmas, Naki! 🎄❤️</h1>
+        <p>My dearest love, this Christmas, I want to shower you with all the warmth and joy you bring to my life. You're my everything—my sunshine, my heart, my forever.</p>
+        <div class="love-words">
+            I love you endlessly, passionately, tenderly, deeply, madly, truly, completely, wholly, utterly, devotedly, ardently, fervently, affectionately, adoringly, cherishingly, romantically, soulfully, blissfully, ecstatically, and eternally. You're my dream come true, my sweetest treasure, my beloved angel.
+        </div>
+        <p>From the moment I met you, my world became brighter. Your smile lights up my days, your laughter fills my heart, and your love makes every moment magical. This holiday season, I promise to cherish you, adore you, and love you more than words can say.</p>
+        <div class="tree">🎄</div>
+        <p>With all my love, Adham</p>
+        <button onclick="showMessage()">Click for a Special Surprise</button>
+        <div id="message">
+            <p>You are the most beautiful, kind, and amazing person I've ever known. Merry Christmas, my love! Let's make more memories together. 💕</p>
+        </div>
+    </div>
+
+    <script>
+        // Snow animation
+        function createSnowflake() {
+            const snowflake = document.createElement('div');
+            snowflake.className = 'snowflake';
+            snowflake.textContent = '❄';
+            snowflake.style.left = Math.random() * 100 + 'vw';
+            snowflake.style.animationDuration = Math.random() * 5 + 5 + 's';
+            document.body.appendChild(snowflake);
+            setTimeout(() => snowflake.remove(), 10000);
+        }
+        setInterval(createSnowflake, 200);
+
+        function showMessage() {
+            document.getElementById('message').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
